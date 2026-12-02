@@ -124,7 +124,7 @@ var K={ca:'ctv9ca',re:'ctv9re',ct:'ctv9ct',ls:'ctv9ls'};
 function lg(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}}
 function lset(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 function nm(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');}
-function td(){return new Date().toISOString().slice(0,10);}
+function td(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
 function uid(){return Math.random().toString(36).slice(2,8);}
 function M(n){return '$'+Math.round(n).toLocaleString('zh-TW');}
 function fdate(d){var x=new Date(d);return(x.getMonth()+1)+'/'+x.getDate();}
